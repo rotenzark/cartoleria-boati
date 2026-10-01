@@ -3,11 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
 <title>Cartoleria Boati — la cartoleria di Porta Romana, dal 1942</title>
 <meta name="description" content="Cartoleria Boati, in Viale Sabotino a Porta Romana dal 1942. Cancelleria, penne, quaderni, cartoline per ogni occasione, materiale scolastico e regali. Tra le 12 botteghe storiche scelte da Dolce & Gabbana per «Autentica».">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css?v=1">
 <link rel="stylesheet" href="css/styles.css?v=1">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232F5FB0'/><text x='50' y='72' font-size='64' font-family='Georgia' font-weight='800' fill='%23F7F3E9' text-anchor='middle'>B</text></svg>">
 </head>
@@ -184,8 +183,8 @@
       </div>
     </div>
     <div class="dove-map reveal">
-      <iframe title="Mappa Cartoleria Boati" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        src="https://www.google.com/maps?q=Cartoleria+Boati+Viale+Sabotino+2+Milano&output=embed"></iframe>
+      <div class="mappa-clic" data-mappa-clic style="--mappa-h: 320px"><template><iframe title="Mappa Cartoleria Boati" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Cartoleria+Boati+Viale+Sabotino+2+Milano&output=embed"></iframe></template><div class="mappa-clic__velo"><a class="mappa-clic__btn" href="https://maps.google.com/?q=Cartoleria+Boati+Viale+Sabotino+2+Milano" target="_blank" rel="noopener">Mostra la mappa</a><p class="mappa-clic__nota">La mappa è di Google: aprendola, Google riceve il tuo indirizzo IP e può usare i suoi cookie.</p></div></div>
     </div>
   </div>
 </section>
@@ -225,6 +224,7 @@
     <span data-i18n="foot.demo">Sito dimostrativo realizzato da Bespoke Studio. Contenuti e recensioni da fonti pubbliche (Google Maps). «Autentica» è un progetto di Dolce & Gabbana.</span>
     <a href="https://bespokestud.io" target="_blank" rel="noopener">bespokestud.io</a>
   </div>
+  <p class="privacy-link"><a href="privacy.html">Privacy</a></p>
 </footer>
 
 <!-- action bar -->
@@ -234,5 +234,6 @@
 </div>
 
 <script src="js/main.js?v=1"></script>
+<script src="js/mappa-clic.js?v=1" defer></script>
 </body>
 </html>
